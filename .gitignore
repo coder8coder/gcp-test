@@ -1,0 +1,19 @@
+node_modules
+.cache
+.config
+.npm
+.vscode
+*.log
+*.tsbuildinfo
+game.js
+
+# Ignore user-specific files
+.bash_history
+.profile
+.sudo_as_admin_successful
+.gitconfig
+.gemini/
+.codeoss/
+.docker/
+.bash_logout
+.bashrc
